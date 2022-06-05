@@ -6,13 +6,13 @@ It is often tough for initial contributors to jump in and start contributing, bu
 
 We consider the project still in the *evolution* phase, with new issues emerging and people working diligently to implement/resolve them as soon as possible. With the support of the core contributors, we had a pleasant experience and everything went as planned.
 
-## Quality level of knowledge artefacts
+## Quality level of knowledge artifacts
 
 ### Documentation
 
 **Rating**: 5
 
-**Description**: The fact that Fig documentation are so straightforward and to the point enhances the whole experience and makes it simple to contribute.
+**Description**: The fact that Fig documentation is so straightforward and to the point enhances the whole experience and makes it simple to contribute.
 
 ### Source Code
 
